@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moneta": {
+      "command": "/Applications/Moneta.app/Contents/Helpers/moneta",
+      "args": ["mcp", "--client", "claude-code"]
+    }
+  }
+}

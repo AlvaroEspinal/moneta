@@ -1,0 +1,11 @@
+{
+  "name": "moneta",
+  "owner": { "name": "Moneta" },
+  "plugins": [
+    {
+      "name": "moneta",
+      "description": "Ask Moneta, the private memory on this Mac, what you worked on. Use this plugin or the Claude Code setup on Moneta's Connect page, not both.",
+      "source": "./plugins/moneta"
+    }
+  ]
+}
